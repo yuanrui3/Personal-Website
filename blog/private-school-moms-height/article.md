@@ -1,121 +1,99 @@
 ---
 title: "Why Private School Moms in China Look So Tall"
-subtitle: "A quantitative look at height, wealth and marriage"
+subtitle: "Short rich men, tall wives, and a school gate in Chengdu"
 date: November 30, 2026
 ---
 
-Walk past the pickup gate of an expensive private middle school in Beijing, Shanghai or Hangzhou and you may notice two things. The mothers look taller than the average Chinese woman is supposed to be. And a fair number of the shorter fathers seem to be married to women who are nearly their height, or taller. The tempting conclusion is that short rich men go looking for tall wives.
+From 2012 to 2016 I was a student at Chengdu Foreign Languages School (成都外国语学校, 成外 for short), one of the best-known private schools in the city. Looking at my classmates' parents, I noticed two things. The mothers looked tall, taller than the women I saw elsewhere in Chengdu. And a surprising number of the shorter fathers stood next to wives who were nearly their own height, or taller.
 
-I checked that idea against the research on Chinese dating, marriage and wages, and then ran the arithmetic. Nothing in the data shows short men seeking out tall women. The scene at the gate comes from four more ordinary things. The national average is the wrong baseline for a big-city mother. Rich households are selected a little for height. Income makes up for height on the marriage market. And once the mothers are a few centimetres taller and in heels, chance alone produces a visible number of couples who look the same height.
+My explanation was simple. Short rich men want tall wives, and money gets them one. I still think so. Nobody has proved it, and the one experiment that could have tested it found nothing. This article is my case anyway. It sets out what the dull explanations can account for, what chance can account for, and why I think the rest is preference. It is an opinion, and I have tried to keep the numbers under it honest.
 
-## "Average" in China is not one number
+## What the dull explanations cover
 
-Any comparison with "the average Chinese woman" depends on which average. Heights in China differ by generation, by region, and between city and countryside.
+There are three of them: the baseline, selection on income, and shoes.
+
+**The baseline.** Sichuan is a short province. In the province's 2014 fitness survey, [20-to-24-year-olds averaged 169.9 cm for men and 158.0 cm for women](https://sports.sina.cn/running/2015-12-16/detail-ifxmszek7172298.d.html?vt=4), each about 2 cm under the national figure for that age. My classmates' parents were older than that, mostly born in the late 1960s and the 1970s. The closest measured group I could find is Chengdu residents aged 40 to 44 in 2019.
 
 | Group | Men | Women | Source |
 | --- | --- | --- | --- |
-| Adults aged 18–44, national, measured | 169.7 cm | 158.0 cm | [National Health Commission, 2020 report](https://english.www.gov.cn/statecouncil/ministries/202206/27/content_WS62b96643c6d02e533532ccf3.html) |
-| Adults aged 20–24, national, measured in 2020 | 172.6 cm | 160.6 cm | [Fifth National Physical Fitness Monitoring Bulletin](https://www.gov.cn/guoqing/2023-03/12/content_5745851.htm) |
+| Chengdu adults aged 40–44, measured in 2019 | 167.0 cm | 157.5 cm | [Chengdu fitness monitoring centre](https://m.thepaper.cn/baijiahao_10535452) |
+| Chengdu adults aged 20–44, measured in 2019 | 169.2 cm | 158.5 cm | Same |
+| All adults, national, 2015 report | 167.1 cm | 155.8 cm | [National Health and Family Planning Commission](https://china.huanqiu.com/article/9CaKrnJMBSN) |
+| Adults aged 18–44, national, 2015 report | 168.5 cm | 157.2 cm | [2020 report](https://english.www.gov.cn/statecouncil/ministries/202206/27/content_WS62b96643c6d02e533532ccf3.html), less the rise it states |
 | 19-year-olds in 2019, national estimate | 175.7 cm | 163.5 cm | [NCD-RisC, *The Lancet*, 2020](https://doi.org/10.1016/S0140-6736(20)31859-6) |
-| Shanghai adults aged 30–44, measured in 2020 | 171.9 cm | 160.0 cm | [Shanghai fitness monitoring bulletin](https://tyj.sh.gov.cn/cmsres/a8/a8bc57f146844175be4b8e74e215cf96/9dba8b50f08ba3cefe344874a7cd34c5.pdf) |
-| Urban workers in 12 cities, 2005 survey | 170.9 cm | 160.4 cm | [Gao and Smyth](https://www.monash.edu/__data/assets/pdf_file/0005/925475/health_human_capital,_height_and_wages_in_china.pdf) |
-| City averages used in a 2013 dating experiment | 172 cm | 160 cm | [Chiappori, Ong, Yang and Zhang](https://aeaweb.org/conference/2018/preliminary/paper/rny6aE6i) |
-| Job seekers' resumes, 287 cities, 2014 | 173.4 cm | 162.0 cm | [Yang, Gao, Liu and Zhou](https://doi.org/10.1016/j.physa.2018.02.151) |
 
-![Mean height of Chinese women in eight published samples. Sources as in the table above; the CFPS and Beijing figures are from Chiappori, Ong, Yang and Zhang.](fig-baselines.svg)
+So the ordinary Chengdu woman of the mothers' generation stood about 157 cm. The last row is my own generation, and it is why none of this would look the same at a school gate today.
 
-Three gaps sit under these numbers.
-
-**Generation.** Between 1985 and 2019 the average 19-year-old Chinese man [grew by about 8 cm](https://www.eurekalert.org/news-releases/669918), from 167.6 to 175.7 cm, and moved from 150th to 65th in the world ranking. Women of the same age went [from 157.4 to 163.5 cm](https://amp.scmp.com/lifestyle/family-relationships/article/3109542/why-children-some-countries-are-taller-others-diet). The men's gain was the largest in the world and the women's the third largest. The 163.5 cm figure describes today's students, though, and not their mothers. A child in middle school in 2026 was born around 2012, so the parents were mostly born in the 1980s. Measured in 2020, Shanghai women aged 35 to 39 averaged 160.0 cm, against 161.7 cm for those aged 20 to 24.
-
-**City and countryside.** The national fitness bulletin reports that urban adults are taller than rural adults and that the gap is wider in older age groups. School surveys show where it comes from. Urban girls were [taller than rural girls at every age from 7 to 18](https://doi.org/10.1186/s12889-017-4402-9) in both 1985 and 2010. The gap peaked at age 11, at 5.56 cm in 1985 and 3.85 cm in 2010. By age 18 it had shrunk to 1.49 cm in 2010, and it was wider than that in 1985.
-
-**Region.** The north is taller than the south. In a national survey of students aged 19 to 22, women [averaged 166.2 cm in Heilongjiang, 164.5 cm in Liaoning and 163.9 cm in Shandong](https://www.thepaper.cn/newsDetail_forward_20950662), with Tianjin, Beijing and Jilin next. Poor provinces also have larger gaps inside them: among 7-year-old girls in 2010, the urban-rural difference was 2.95 cm in Guizhou and 0.72 cm in Tianjin.
-
-So before any marriage sorting, a woman who grew up in a big-city household comes from a group that stands about 2 to 4 cm above the 158.0 cm headline. The measured Shanghai figure sits at the bottom of that range. The resumes and dating profiles sit at the top, and they are self-reported, which usually runs a little tall. They are useful anyway, because the women who wrote them in 2013 and 2014 were the same 1980s generation that now stands at the middle-school gate.
-
-## What the marriage data say
-
-Do short rich men add to this by choosing tall wives? The most direct evidence is a working paper by Pierre-André Chiappori, David Ong, Yu Yang and Junsen Zhang, [*Marrying Up: Trading Off Spousal Income and Spousal Height*](https://aeaweb.org/conference/2018/preliminary/paper/rny6aE6i). In 2013 they posted 360 artificial profiles on one of China's largest dating sites, in Beijing, Shanghai, Chengdu and Shenzhen, with heights and incomes assigned at random. The men were 166, 172 or 178 cm and the women 155, 160 or 165 cm, which is one standard deviation below, at and above the city averages. The authors recorded who clicked on whom and compared the result with married couples in the China Family Panel Studies (CFPS).
-
-**Short men showed no taste for tall women.** Men of 172 and 178 cm visited the 165 cm profiles most, women 7 to 13 cm shorter than themselves. Men of 166 cm showed no pattern at all. That is thin evidence, because only 34 visits came from short men, and the experiment did not sort visitors by wealth. It is still the only experiment I could find, and it gives the popular story nothing to stand on.
-
-**Women trade height against income.** Men were indifferent to a woman's income. Women wanted both height and income in a man, and the exchange rate depended on their own height. Short women visited short men least of all, and it took the largest rise in income to make up for a short man's missing centimetres in their eyes. That last difference is only marginally significant. The CFPS couples point the same way. Among short wives who became mothers early, the husband's income falls as his height rises. The authors read this as short women giving up income to get height, for the sake of taller children.
-
-**The male-taller norm holds.** The best couple-level data I found in a Chinese society is from Taiwan. Among [1,344 married couples who were parents of elementary school children](https://doi.org/10.1177/1474704916671522), the husband averaged 169.4 cm and the wife 157.9 cm, the correlation between their heights was 0.23, and the wife was taller in 32 couples, or 2.38%. Random pairing of the same people would give 4.84%. In a large British cohort the wife was taller in [about 4% of couples](https://pmc.ncbi.nlm.nih.gov/articles/PMC3546926).
-
-Put together, a short rich man is not hunting for a 170 cm wife. His income is doing the work his height cannot. Short men do badly even with short women unless they earn a lot, so the short men who marry into the well-off urban pool are likely to be the high earners. This does not mean a private school has more short fathers than the street outside. Taller men earn more too, so the fathers there should be slightly taller than average. It means that the short fathers who are there tend to be the ones whose income cleared the bar.
-
-## The height premium at work
-
-Height is paid for in the Chinese labour market, for both sexes.
-
-| Study | Data | Men, per cm | Women, per cm |
-| --- | --- | --- | --- |
-| [Gao and Smyth (2010)](https://econpapers.repec.org/RePEc:mos:moswps:2009-05) | China Urban Labour Survey 2005, 12 cities, 11,512 workers, hourly wage | +1.1% (OLS), +4.8% (IV) | +0.9% (OLS), +10.8% (IV) |
-| [Yamamura, Smyth and Zhang (2015)](https://econpapers.repec.org/RePEc:eee:ehbiol:v:19:y:2015:i:c:p:62-74) | Individual survey data, hourly wage | +1.18% through the market, +0.06% through Party membership | +1.04% through the market, none through Party membership |
-| [Yang, Gao, Liu and Zhou (2018)](https://doi.org/10.1016/j.physa.2018.02.151) | 141,064 resumes from two job sites, expected salary, with controls | +0.7% | +0.8% |
-
-The plain estimates agree: about 1% more pay for each centimetre, for men and women alike. It is sometimes said that the premium is far larger for Chinese women. That holds only in two places. One is the raw resume data, where it is 1.3% per centimetre for women against 0.7% for men, a gap that stops being significant once education, experience and region are controlled. The other is the instrumental-variable (IV) estimate of 10.8%.
-
-The IV figure should not be read as the price of a centimetre. Taken literally, it would mean a woman 10 cm taller earns nearly three times as much. The instruments are childhood conditions, such as doctors per person where she grew up, so what the estimate picks up is the return to a healthy, well-fed childhood, which also makes people tall. A later study that used [genetic variation as the instrument](https://pmc.ncbi.nlm.nih.gov/articles/PMC7147798) found little causal effect of height itself. For this article that is the useful reading. Height is a marker of background. Tall women are more often the daughters of urban, well-fed, well-schooled households, and those households also produce high earners.
-
-Some of the premium is open screening. Peter Kuhn and Kailing Shen studied [1.05 million ads on the job board Zhaopin](https://econpapers.repec.org/RePEc:oup:qjecon:v:128:y:2013:i:1:p:287-336) from 2008 to 2010 and found a stated height requirement in 2.6% of them. Of the ads that asked for both height and looks, 55.9% requested women and 5.9% requested men. When the ad also set an age limit under 25, 87.1% requested women. These requirements thin out as the skill level of the job rises, so they shape service work more than the professional jobs that pay private school fees.
-
-Marriage then sorts by class. Chinese couples match closely on education, and [the match has tightened over the past century](https://yuxie.scholar.princeton.edu/publications/trends-educational-assortative-marriage-china-over-past-century). A well-off man who marries within his own circle is choosing from the taller pool whether he cares about height or not.
-
-## Putting the numbers together
-
-How much does each layer add? The first comes straight from the table. The second can be computed. If log wages rise by $\beta$ per centimetre, the correlation between height and log wage is $\rho = \beta\,\sigma_h / \sigma_w$, where $\sigma_h$ is the standard deviation of height and $\sigma_w$ that of log wages. Keeping only the top share $p$ of earners then raises mean height by
+**Selection on income.** 成外 is expensive. Its tuition was [34,800 yuan a year in 2017](https://m.sohu.com/n/491205612/). Tall people earn more in China, by about 1% for each centimetre, in [three](https://econpapers.repec.org/RePEc:mos:moswps:2009-05) [separate](https://econpapers.repec.org/RePEc:eee:ehbiol:v:19:y:2015:i:c:p:62-74) [studies](https://doi.org/10.1016/j.physa.2018.02.151), and about equally for men and women. A school that filters on income therefore filters a little on height. How much can be computed. If log wages rise by $\beta$ per centimetre, the correlation between height and log wage is $\rho = \beta\,\sigma_h / \sigma_w$, where $\sigma_h$ is the standard deviation of height and $\sigma_w$ that of log wages. Keeping only the top share $p$ of earners raises mean height by
 
 $$\Delta h = \rho\,\sigma_h\,\frac{\phi(z_p)}{p}$$
 
-where $z_p$ is the cut-off in standard deviations and $\phi$ is the normal density. With $\beta$ between 0.8% and 1.3%, $\sigma_h = 5$ cm for women and $\sigma_w$ between 0.5 and 0.8, the correlation is only 0.05 to 0.13. Selecting the top 5% of earners adds 0.5 to 1.3 cm, and the top 1% adds 0.7 to 1.7 cm. A shift of 2.5 cm would need a correlation of 0.24, roughly two to five times what the wage studies support. Selection on income is real, and it is the smallest layer.
+where $z_p$ is the cut-off in standard deviations and $\phi$ is the normal density. With $\beta$ between 0.8% and 1.3%, $\sigma_h = 5$ cm for women and $\sigma_w$ between 0.5 and 0.8, the top 5% of earners are 0.5 to 1.3 cm taller than average. For men the same sum gives about 1.3 cm. Selection on income is real and it is small.
 
-| Layer | Shift in women's height | Basis |
-| --- | --- | --- |
-| National baseline | 158.0 cm | Measured, ages 18–44 |
-| Big-city upbringing | +2 to +3.5 cm | Urban samples at 160.0 to 162.0 cm, less a discount for self-reporting |
-| Selection on income | +0.5 to +1.5 cm | The formula above |
-| **Barefoot** | **about 161 to 163 cm** | |
-| Shoes | +3 to +5 cm, apparent | My assumption for heeled boots and platforms |
-| **At the gate** | **about 164 to 168 cm** | 6 to 10 cm above the national headline |
+**Shoes.** Heeled boots and platforms add 3 to 5 cm to how tall a woman looks. That figure is my assumption.
 
-A mother who looks 166 cm in her shoes is 8 cm above the number most people carry in their heads. She is not 8 cm taller than the women she grew up with. Most of the difference is the baseline and the shoes.
+Add them up. The mothers at 成外 should have averaged about 158 to 159 cm barefoot and looked 161 to 164 cm in their shoes. That is 4 to 6 cm above the ordinary Chengdu woman of their age, and most of it is shoes. The mothers I remember looked taller than that. Memory is weak evidence, and I was a teenager. But if I am right, income cannot be the reason, because income buys about one centimetre.
 
-## The school gate as a model
+## What chance covers
 
-The second half of the observation is the short father with a wife as tall as he is. To see how often that should happen with no preference for tall wives at all, I used a standard model in which the two heights in a couple follow a bivariate normal distribution.
+The second thing I noticed was the short father with a wife as tall as he was. Some of those couples need no explanation, and it is worth knowing how many.
 
-The model was checked against the Taiwanese parents first. With their means and standard deviations and no correlation, it puts the wife taller in 5.1% of couples, close to the paper's own random-pairing figure of 4.84%. With the observed correlation of 0.23 it gives 3.2%. The real figure is 2.38%. So ordinary sorting on height explains about 70% of the distance between chance and reality, and the rest is couples avoiding the wife-taller match. The model overstates such couples by about a quarter, and the numbers below should be read as upper bounds.
+I used a standard model in which the two heights in a couple follow a bivariate normal distribution. I checked it first against the best couple data I could find in a Chinese society, [1,344 Taiwanese couples who were parents of elementary school children](https://doi.org/10.1177/1474704916671522). There the husband averaged 169.4 cm and the wife 157.9 cm, the correlation between their heights was 0.23, and the wife was taller in 2.38% of couples. The model gives 3.2%. It overstates such couples by about a quarter, because real couples avoid the wife-taller match a little more than the correlation implies. The numbers below are upper bounds.
 
-For the gate I set fathers at 173 cm with a standard deviation of 6, mothers at 162 cm with a standard deviation of 5, and the same correlation of 0.23. The father's figure is the measured Shanghai mean plus about a centimetre of income selection. The mother's is the middle of the range above. Her shoes add 2 cm more than his.
+For the gate I set fathers at 168 cm with a standard deviation of 6 and mothers at 158 cm with a standard deviation of 5. Those are the Chengdu figures above plus up to a centimetre of income selection. The correlation is the same 0.23, and her shoes add 2 cm more than his. Nobody in the model prefers anything.
 
-- At the national averages and barefoot, the wife is as tall as the husband or taller in 4.4% of couples.
-- At the gate and in shoes, she looks as tall or taller in 9.5% of couples, about one in ten. In 19% she is within 3 cm of him.
-- The chance depends heavily on his height: 25% for a 166 cm father, 15% at 168 cm, 3% at 173 cm and 0.2% at 179 cm.
-- Fathers of 168 cm or less are 20% of all fathers in the model and 71% of the couples where the wife looks as tall.
-- In those couples the average barefoot heights are 165.5 cm for the husband and 166.7 cm for the wife.
+- The wife looks as tall as her husband, or taller, in 12% of couples. That is about one in eight.
+- The chance depends on his height: 38% for a 160 cm father, 26% at 162 cm, 13% at 165 cm and 5% at 168 cm.
+- Fathers of 162 cm or less are 16% of the fathers and 58% of the couples where she looks as tall.
+- In those couples the average barefoot heights are 161.0 cm for the husband and 162.4 cm for the wife.
 
-![Chance that a wife looks as tall as her husband or taller, by his height. Model: fathers 173 cm (SD 6), mothers 162 cm (SD 5), correlation 0.23. Code below.](fig-gate.svg)
+![Chance that a wife looks as tall as her husband or taller, by his height, with no preference built in. Model: fathers 168 cm (SD 6), mothers 158 cm (SD 5), correlation 0.23. Code below.](fig-gate.svg)
 
-The last bullet is the scene at the gate: a man of about 165 cm beside a woman of about 167. The model contains no taste for tall wives. Because the correlation is positive, its short men have slightly shorter wives than its tall men do, 160.7 cm on average for a 166 cm father against 162.0 cm for a 173 cm one. The same-height couples are the tail of a normal distribution. They are concentrated among short fathers by arithmetic, and heels put them on show.
+So some of what I saw was arithmetic. A short man is close to the average woman's height to begin with, and heels do the rest.
+
+The model also makes a prediction that my hypothesis contradicts. Because the correlation is positive, its short fathers have slightly shorter wives than its tall fathers do: 156.8 cm on average for a 162 cm father, against 158.0 cm for a 168 cm one. I think that among rich men the sign flips, and the short ones have the taller wives. That is the whole difference between the dull story and mine.
+
+## Why I think it is preference
+
+**Men want tall women.** In a 2009 survey of 699 people by researchers at Southwest University, [Chinese men put their ideal partner at 163.9 cm](https://www.huxiu.com/article/436336.html). That is 6 cm above the average Chengdu woman of the mothers' generation. In the same survey 53% of men said they would accept a partner as tall as themselves or taller. Only 3.4% of women would accept one as short as themselves or shorter. At Nanjing's mass matchmaking fair, a survey found [height at the top of the list of requirements](https://k.sina.cn/article_1653689003_62914aab001004iqv.html) for both sexes. And when employers screen on looks, tall is part of the package. Among [1.05 million Chinese job ads](https://econpapers.repec.org/RePEc:oup:qjecon:v:128:y:2013:i:1:p:287-336), those that asked for both height and looks requested women 55.9% of the time and men 5.9% of the time.
+
+![Height of women in six samples, and the partner height Chinese men called ideal in a 2009 survey. Sources as in the table and text above.](fig-baselines.svg)
+
+**The experiment that found nothing was looking at clicks.** In 2013 Pierre-André Chiappori, David Ong, Yu Yang and Junsen Zhang [posted 360 artificial profiles](https://aeaweb.org/conference/2018/preliminary/paper/rny6aE6i) on a large Chinese dating site, in Beijing, Shanghai, Chengdu and Shenzhen, with heights and incomes assigned at random. Their summary is that both men and women search more for taller members of the opposite sex. Men of 172 and 178 cm clicked most on the tallest women's profiles, at 165 cm. Men of 166 cm showed no pattern.
+
+That last result is the main evidence against me, and I do not think it is strong. It rests on 34 visits. The paper does not report the visitors' incomes, and most men on any dating site earn ordinary money. And a click is a bet. A 166 cm man on an ordinary income who passes over the 165 cm profiles is being realistic. That tells us about his chances and says little about his taste. The authors assume that visits are not strategic and do not test it.
+
+**Money changes the odds, and most with taller women.** The same authors measure what a centimetre is worth. Among married couples in the China Family Panel Studies, [a short wife values one more centimetre of husband like a 17 to 19% rise in his income](https://conference.iza.org/conference_files/DATA_2021/ong_d26296.pdf). That is more than three times the figure for medium-height wives and twice the figure for tall wives. The clicks point the same way. At the short end of the male range, short women's visits responded strongly to a man's height, medium women's weakly, and tall women's not at all. The women who punish a short man hardest are the short ones. The authors' explanation is that short women want height for their children's sake. A tall woman, I would add, already has it to give.
+
+Read from the man's side, this is the price list my hypothesis needs. A short man's missing centimetres cost him most with short women and far less with women of medium height and above. If he has money, a taller wife is both what he would like and where his money goes furthest.
+
+**The exchange shows up where couples have been measured.** In two cohorts of American couples, [short men had 24% lower odds of earning less than their wives](https://www.nber.org/papers/w20402) than men of average height, and 48% lower odds of earning the same. The authors read this as short men making up for height with a larger share of the couple's income. Short men were also far more likely to have a wife taller than themselves, though my own model shows that most of that is arithmetic.
+
+**The motive is the children.** The saying goes 爹矮矮一个，娘矮矮一窝: a short father makes one short child, a short mother makes a short brood. [Plenty of people check a match's height because of it](https://www.peopleapp.com/rmharticle/30022449518). The genetics are close to even between the parents, but the saying is not empty. Across 14 low- and middle-income countries, [a mother's height predicted a young child's height about twice as strongly as a father's](https://doi.org/10.3389/fnut.2021.650976), partly through conditions in the womb. And true or not, the belief is what people act on. Chiappori and his co-authors read short women as paying for a tall husband to get taller children. A short man who has made money has the same reason to pay for a tall wife, and in a province where almost everyone is short, he has more of it.
+
+## What cuts against me
+
+- In the same married-couple data, the husband's income does not significantly predict his wife's height, while his own height does. The estimate is positive and small. It averages over all husbands, so an effect among short men alone could be hidden in it.
+- A study of an American dating site built a test for people hiding their true preferences and [found no evidence of it](https://fds.duke.edu/db/aas/Economics/faculty/dan.ariely/publications/265988). If that holds in China, the clicks of short men mean what they appear to mean.
+- Nobody has measured the parents at 成外. I have a memory, and the model says chance alone would have shown me a same-height couple in about one pair in eight.
+
+One regression would settle it: among short husbands only, does the wife's height rise with his income? The dull story says no, and the model predicts wives slightly below average. Mine says yes. The panel data to run it exist, and I have not found anyone who has.
 
 ## The takeaway
 
-The observation is what the statistics predict, and the popular explanation for it is backwards. No study shows short rich men in China seeking tall wives. The one experiment on the question found that short men had no preference for tall women, and married couples still overwhelmingly follow the male-taller norm.
+Most of what makes private school mothers look tall is ordinary. They are a centimetre or so taller than other women, they are in heels, and chance alone puts a short father next to a wife who looks as tall in about one couple in eight.
 
-What the gate shows is selection on both sides. Big-city women of the mothers' generation are 2 to 4 cm above the national average before anything else happens, and sorting by education and income adds about a centimetre more. Women trade a man's height against his income, so wealth keeps shorter men in that pool. In the model of a private school gate, one father in five is 168 cm or shorter, and about a third of those have a wife who looks as tall as they do. From the pavement, that reads as a preference.
+I do not think that is all of it. Men say they want a woman about 164 cm tall. Short men do not chase her on dating sites, because for most of them it would be a wasted click. Money changes that calculation, and it changes it most with women of medium height and above, who put a far lower price on a man's height than short women do. A school that charges what 成外 charges is where the short men with money are gathered. I think what I saw at the gate was partly what it looked like: a preference, held by people who could afford it.
 
 ## Method and limits
 
-Every external figure was checked against the cited paper or report, or against its official summary. Three things in this article are mine: the selection formula, the model of the school gate, and the assumption about shoes.
+Every external figure was checked against the cited paper or report, or against its official summary. The selection formula, the model of the school gate and the assumption about shoes are mine, and so is the opinion.
 
-- No one has published the heights of private school parents, so the article shows what to expect and does not measure it.
-- The samples mix measured and self-reported heights. The measured ones (the national reports and the Shanghai bulletin) give the smaller gaps. The Shanghai row is the unweighted mean of three five-year age groups.
-- *Marrying Up* is a working paper marked as preliminary, and its result for short men rests on 34 visits.
-- The model assumes normal heights and a single correlation. The standard deviations are the one-standard-deviation steps of the dating experiment. The spread of log wages, 0.5 to 0.8, is my assumed range.
-- The Taiwanese couples were surveyed in 2001 and 2002. I use them for the correlation and for the check on the model, and not for their averages.
+- The Chengdu group aged 40 to 44 is the closest measured match to my classmates' parents, who were on average a few years older and probably slightly shorter.
+- The national row for ages 18 to 44 is derived. The 2020 report gives 169.7 and 158.0 cm and says these were 1.2 and 0.8 cm above the 2015 report.
+- The model assumes normal heights and one correlation, taken from Taiwanese couples surveyed in 2001 and 2002. The standard deviations are the one-standard-deviation steps of the dating experiment. The spread of log wages, 0.5 to 0.8, is my assumed range.
+- *Marrying Up* is a working paper marked as preliminary. The American study is a working paper too.
+- The Southwest University survey and the Nanjing survey are cited from press reports of them.
 
 ## Code
 
@@ -126,12 +104,11 @@ Two Python scripts reproduce the calculations and the figures.
 
 ## Further reading
 
-- Pierre-André Chiappori, David Ong, Yu Yang and Junsen Zhang, [*Marrying Up: Trading Off Spousal Income and Spousal Height*](https://aeaweb.org/conference/2018/preliminary/paper/rny6aE6i), working paper, 2017
+- Pierre-André Chiappori, David Ong, Yu Yang and Junsen Zhang, [*Marrying Up: Trading Off Spousal Income and Spousal Height*](https://aeaweb.org/conference/2018/preliminary/paper/rny6aE6i), working paper, 2017, and the [2021 slides](https://conference.iza.org/conference_files/DATA_2021/ong_d26296.pdf)
+- Abigail Weitzman and Dalton Conley, [*From Assortative to Ashortative Coupling*](https://www.nber.org/papers/w20402), NBER working paper, 2014
 - Hung-Lin Tao, ["Male-Taller and Male-Not-Too-Tall Norms in Taiwan"](https://doi.org/10.1177/1474704916671522), *Evolutionary Psychology*, 2016
-- Gert Stulp and colleagues, ["Are Human Mating Preferences with Respect to Height Reflected in Actual Pairings?"](https://pmc.ncbi.nlm.nih.gov/articles/PMC3546926), *PLoS ONE*, 2013
 - Peter Kuhn and Kailing Shen, ["Gender Discrimination in Job Ads: Evidence from China"](https://econpapers.repec.org/RePEc:oup:qjecon:v:128:y:2013:i:1:p:287-336), *Quarterly Journal of Economics*, 2013
 - Wenshu Gao and Russell Smyth, ["Health Human Capital, Height and Wages in China"](https://econpapers.repec.org/RePEc:taf:jdevst:v:46:y:2010:i:3:p:466-484), *Journal of Development Studies*, 2010
-- Eiji Yamamura, Russell Smyth and Yan Zhang, ["Decomposing the effect of height on income in China"](https://econpapers.repec.org/RePEc:eee:ehbiol:v:19:y:2015:i:c:p:62-74), *Economics & Human Biology*, 2015
-- Xiao Yang, Jian Gao, Jin-Hu Liu and Tao Zhou, ["Height conditions salary expectations: Evidence from large-scale data in China"](https://doi.org/10.1016/j.physa.2018.02.151), *Physica A*, 2018
-- Yong Xu and Lei Hang, ["Height inequalities and their change trends in China during 1985–2010"](https://doi.org/10.1186/s12889-017-4402-9), *BMC Public Health*, 2017
+- Günter Hitsch, Ali Hortaçsu and Dan Ariely, ["What makes you click? Mate preferences in online dating"](https://fds.duke.edu/db/aas/Economics/faculty/dan.ariely/publications/265988), *Quantitative Marketing and Economics*, 2010
+- DT财经, [《数据告诉你：男女身高多少最受欢迎？》](https://www.huxiu.com/article/436336.html), 2021
 - NCD Risk Factor Collaboration, ["Height and body-mass index trajectories of school-aged children and adolescents from 1985 to 2019"](https://doi.org/10.1016/S0140-6736(20)31859-6), *The Lancet*, 2020
