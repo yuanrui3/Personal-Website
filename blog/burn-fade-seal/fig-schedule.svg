@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 424" width="760" height="424" role="img" aria-label="Copies burn, a system’s own records fade, records of the world are sealed" font-family="Lato, Helvetica, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#9a9a9a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="424" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="700" fill="#222">Copies burn, a system’s own records fade, records of the world are sealed</text>
+
+  <g fill="none" stroke="#9a9a9a" stroke-width="1.25">
+    <path d="M320 132V156H200V180" marker-end="url(#arrow)"/>
+    <path d="M440 132V156H560V180" marker-end="url(#arrow)"/>
+    <path d="M170 252V276H110V312" marker-end="url(#arrow)"/>
+    <path d="M230 252V276H290V312" marker-end="url(#arrow)"/>
+    <path d="M530 252V276H470V312" marker-end="url(#arrow)"/>
+    <path d="M590 252V276H650V312" marker-end="url(#arrow)"/>
+  </g>
+
+  <g>
+    <rect x="250" y="60" width="260" height="72" rx="8" fill="none" stroke="#9a9a9a" stroke-width="1.25"/>
+    <text x="380" y="84" text-anchor="middle" font-weight="700" fill="#222">Is it a copy?</text>
+    <text x="380" y="100" text-anchor="middle" font-size="11.5" fill="#222">Do its source and its recipe</text>
+    <text x="380" y="116" text-anchor="middle" font-size="11.5" fill="#222">both still exist?</text>
+  </g>
+  <g>
+    <rect x="70" y="180" width="260" height="72" rx="8" fill="none" stroke="#9a9a9a" stroke-width="1.25"/>
+    <text x="200" y="204" text-anchor="middle" font-weight="700" fill="#222">Read often?</text>
+    <text x="200" y="220" text-anchor="middle" font-size="11.5" fill="#222">Would regenerating it cost</text>
+    <text x="200" y="236" text-anchor="middle" font-size="11.5" fill="#222">more than keeping it?</text>
+  </g>
+  <g>
+    <rect x="430" y="180" width="260" height="72" rx="8" fill="none" stroke="#9a9a9a" stroke-width="1.25"/>
+    <text x="560" y="204" text-anchor="middle" font-weight="700" fill="#222">Which way does it point?</text>
+    <text x="560" y="220" text-anchor="middle" font-size="11.5" fill="#222">At the system’s own state,</text>
+    <text x="560" y="236" text-anchor="middle" font-size="11.5" fill="#222">or at the world and people?</text>
+  </g>
+
+  <g>
+    <rect x="28" y="312" width="164" height="88" rx="8" fill="#1772d0" fill-opacity="0.08" stroke="#1772d0" stroke-width="2"/>
+    <text x="110" y="336" text-anchor="middle" font-weight="700" fill="#222">Keep live</text>
+    <text x="110" y="352" text-anchor="middle" font-size="11.5" fill="#222">as a cache until</text>
+    <text x="110" y="368" text-anchor="middle" font-size="11.5" fill="#222">the reads stop,</text>
+    <text x="110" y="384" text-anchor="middle" font-size="11.5" fill="#222">then burn it</text>
+  </g>
+  <g>
+    <rect x="208" y="312" width="164" height="88" rx="8" fill="#1772d0" fill-opacity="0.08" stroke="#1772d0" stroke-width="2"/>
+    <text x="290" y="336" text-anchor="middle" font-weight="700" fill="#222">Burn</text>
+    <text x="290" y="352" text-anchor="middle" font-size="11.5" fill="#222">delete it, or destroy</text>
+    <text x="290" y="368" text-anchor="middle" font-size="11.5" fill="#222">the key of an</text>
+    <text x="290" y="384" text-anchor="middle" font-size="11.5" fill="#222">encrypted copy</text>
+  </g>
+  <g>
+    <rect x="388" y="312" width="164" height="88" rx="8" fill="#1772d0" fill-opacity="0.08" stroke="#1772d0" stroke-width="2"/>
+    <text x="470" y="336" text-anchor="middle" font-weight="700" fill="#222">Fade</text>
+    <text x="470" y="352" text-anchor="middle" font-size="11.5" fill="#222">keep summaries and</text>
+    <text x="470" y="368" text-anchor="middle" font-size="11.5" fill="#222">samples; drop rows</text>
+    <text x="470" y="384" text-anchor="middle" font-size="11.5" fill="#222">on a stated schedule</text>
+  </g>
+  <g>
+    <rect x="568" y="312" width="164" height="88" rx="8" fill="#1772d0" fill-opacity="0.08" stroke="#1772d0" stroke-width="2"/>
+    <text x="650" y="336" text-anchor="middle" font-weight="700" fill="#222">Seal</text>
+    <text x="650" y="352" text-anchor="middle" font-size="11.5" fill="#222">encrypt and write once</text>
+    <text x="650" y="368" text-anchor="middle" font-size="11.5" fill="#222">to passive media;</text>
+    <text x="650" y="384" text-anchor="middle" font-size="11.5" fill="#222">personal: 72-year seal</text>
+  </g>
+
+  <g font-size="11.5" fill="#777" text-anchor="middle">
+    <text x="260" y="150">a copy</text>
+    <text x="500" y="150">an original</text>
+    <text x="140" y="270">yes</text>
+    <text x="260" y="270">no</text>
+    <text x="500" y="270">own state</text>
+    <text x="620" y="270">the world</text>
+  </g>
+</svg>
